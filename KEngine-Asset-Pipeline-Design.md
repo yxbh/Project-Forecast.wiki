@@ -56,5 +56,9 @@ Packed assets are KEngine resource files that contain a manifest and a set of re
 By default, KEngine will look for packed assets in a specific set of paths relative to the application's executable.
 
 
+# KEngine Asset Utility
+GUI tool for managing and generating manifests and asset files.
+
+
 # User Stories
 
