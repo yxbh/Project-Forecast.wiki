@@ -27,6 +27,8 @@ The KEngine asset pipeline considers the following:
 * The management of resources in KEngine during application runtime.
 * Packing of multiple resource files into a single packed resource to reduce disk seek time and fragmentation and protection of asset IP.
 * The design and use of a GUI utility to help organise and generate resource files for consumption by the KEngine asset manager.
+* Composite resources: resources that are composed of other resources. E.g. sprite animation resource that describes a sequence of sprite frames that are consisted of texture resources.
+
 
 # Use Cases
 
